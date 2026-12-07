@@ -1,0 +1,266 @@
+* {
+  box-sizing: border-box;   
+}
+
+html {
+  font-size: 16px;         
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #3b2a20;
+  background-color: #fffaf3;
+}
+
+.navbar {
+  padding: 1rem 5%;         
+  background-color: #3b2a20;
+  text-align: center;
+}
+
+.logo {
+  display: inline-block;
+  margin: 0 2rem 0.5rem 0;
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #f5c16c;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: inline-block;
+}
+
+.nav-links a {
+  display: inline-block;  
+  padding: 0.3em 0.8em;     
+  margin: 0 0.2rem;
+  border: 1px solid #f5c16c;
+  border-radius: 20px;
+  color: #fffaf3;
+  font-size: 0.9rem;
+  text-decoration: none;    
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hero {
+  height: 80vh;            
+  min-height: 400px;        
+  padding-top: 18vh;
+  background-color: #c8742f;
+  color: white;
+  text-align: center;
+}
+
+.hero-small {
+  margin: 0;
+  font-size: 1.2rem;
+  font-style: italic;
+  letter-spacing: 3px;
+}
+
+.hero-title {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 7vw;         
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.hero-text {
+  max-width: 500px;       
+  margin: 0 auto 2rem;     
+  font-size: 1.1rem;
+  word-spacing: 2px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8em 2em;
+  border: 3px solid white;
+  border-radius: 30px;
+  background-color: #3b2a20;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section {
+  padding: 4rem 5%;        
+  text-align: center;
+}
+
+.section-light {
+  background-color: #f6e6d3;
+}
+
+.section-title {
+  display: block;          
+  margin: 0 auto 2rem;     
+  padding-bottom: 0.3rem;
+  border-bottom: 4px solid #c8742f;
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: normal;
+}
+
+.about-text {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.05rem;
+  text-align: justify;
+  text-indent: 40px;         
+}
+
+
+
+.card {
+  display: inline-block;      
+  vertical-align: top;
+  width: 28%;                
+  min-width: 230px;           
+  max-width: 320px;
+  margin: 0.8rem;
+  padding: 1.5rem;
+  border: 2px solid #e0c3a0;
+  border-radius: 16px;
+  background-color: white;
+}
+
+.card-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1rem;        
+  border: 3px dashed #c8742f;
+  border-radius: 50%;        
+  background-color: #fff3e0;
+  font-size: 2.5rem;
+  line-height: 74px;         
+}
+
+.card-title {
+  margin: 0;
+  font-size: 1.2rem;
+  font-variant: small-caps;
+}
+
+.card-text {
+  min-height: 3.2em;          
+  font-size: 0.9rem;
+  color: #6b5444;
+}
+
+.price {
+  display: inline-block;
+  padding: 0.3em 1em;
+  border-radius: 8px;
+  background-color: #3b2a20;
+  color: #f5c16c;
+  font-weight: bold;
+}
+
+
+.sold-out {
+  display: none;
+}
+
+
+
+.offer {
+  padding: 1.5rem 5%;
+  border-top: 5px dotted #3b2a20;
+  border-bottom: 5px dotted #3b2a20;
+  background-color: #f5c16c;
+  text-align: center;
+}
+
+.offer-text {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.offer-text strong {
+  display: inline;            
+  color: #b3261e;
+  text-decoration: underline;
+}
+
+
+
+.reviews-box {
+  width: 90%;
+  max-width: 600px;
+  height: 250px;              
+  overflow: scroll;           
+  margin: 0 auto;
+  padding: 1rem;
+  border: 3px double #c8742f;
+  border-radius: 12px;
+  background-color: white;
+  text-align: left;
+}
+
+.review {
+  margin: 0 0 1rem;
+  padding: 0.8rem;
+  border-left: 5px solid #f5c16c;
+  background-color: #fffaf3;
+  font-style: italic;
+}
+
+.reviewer {
+  font-style: normal;
+  font-weight: bold;
+  color: #c8742f;
+}
+
+
+.info-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 28%;
+  min-width: 220px;
+  margin: 0.8rem;
+  padding: 1.5rem;
+  border: 2px solid #3b2a20;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.info-title {
+  margin-top: 0;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.closed {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+
+.secret {
+  visibility: hidden;
+}
+
+.footer {
+  padding: 1rem;
+  background-color: #3b2a20;
+  color: #f5c16c;
+  text-align: center;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.footer p {
+  margin: 0;
+}
